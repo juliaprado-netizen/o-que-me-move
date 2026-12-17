@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #E6D7BE;
+  color: #2C1E16;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+
+.topo {
+  padding: 40px 32px 24px;
+  border-bottom: 1px solid #C5A059;
+}
+
+.etiqueta {
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #7A1C1C;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #7A1C1C;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 25px;
+  color: #7A1C1C;
+  margin-bottom: 10px;
+}
+
+/* Menu simples */
+.menu {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #C5A059;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.menu a {
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  text-decoration: none;
+  color: #2C1E16;
+  border-bottom: 1px solid transparent;
+}
+
+.menu a:hover {
+  color: #7A1C1C;
+  border-bottom: 1px solid #7A1C1C;
+}
+
+.conteudo {
+  padding: 28px 32px 40px;
+}
+
+.trecho {
+  margin-bottom: 36px;
+}
+
+.trecho p {
+  margin-bottom: 14px;
+}
+
+.citacao {
+  font-style: italic;
+  color: #7A1C1C;
+  padding-left: 14px;
+  border-left: 2px solid #C5A059;
+}
+
+.trecho img {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  display: block;
+  margin-top: 10px;
+}
+
+.fotos-corridas {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.fotos-corridas img {
+  width: 50%;
+  max-width: none;
+  margin-top: 0;
+}
+
+/* Galeria corrida */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.galeria img {
+  flex: 1 1 220px;
+  max-width: none;
+  height: 190px;
+  object-fit: cover;
+  margin-top: 0;
+}
+
+.rodape {
+  padding: 20px 32px;
+  border-top: 1px solid #C5A059;
+  text-align: center;
+}
+
+/* Imagens dentro dos trechos (passado, presente, futuro) */
+.trecho img {
+  width: 100%;
+  max-width: 280px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  margin-top: 10px;
+}
+
+/* Imagens que ficam lado a lado (ex: personagem) */
+.fotos-corridas {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.fotos-corridas img {
+  width: 50%;
+  max-width: 260px;
+  height: 280px;
+  object-fit: cover;
+  margin-top: 0;
+}
+
+/* Imagens da galeria */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.galeria img {
+  flex: 1 1 180px;
+  max-width: 220px;
+  height: 170px;
+  object-fit: cover;
+  margin-top: 0;
+}
